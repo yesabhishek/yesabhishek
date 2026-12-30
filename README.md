@@ -1,71 +1,65 @@
-# Hi, I'm Abhishek Choudhury
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lap-dark.svg">
+  <img src="./assets/lap-light.svg" width="100%" alt="Abhishek Choudhury. I build AI agents, then deal with what breaks after the demo. A race circuit runs from Demo through Data, Agents, Guardrails and Monitoring.">
+</picture>
 
-Senior software engineer in Hyderabad, building software for AI and distributed systems. I work across backend platforms, data pipelines, cloud infrastructure, and agent systems, currently at **ValueLabs**.
+Hi, I'm Abhishek. I'm a senior software engineer at **ValueLabs** in Hyderabad, and most of my work is the part of the lap that comes after "Demo".
 
-I like software that feels calm under pressure: fast when it needs to be, legible when someone else has to maintain it, and simple enough that the user never has to think about the machinery underneath.
+My first programs were little scripts that drew shapes on a Windows XP machine. Since then I've built 31 projects, 16 of them this year. Three got sold. One took six months and got 7 users. I'd build it again.
 
-Full story at **[abhishekchoudhury.com](https://www.abhishekchoudhury.com)**
+## Everything here started with a question
 
----
+| I kept wondering | So I built |
+|:---|:---|
+| How do you review code you didn't write? | [**Modo**](https://yesabhishek.github.io/modo/), a small, quiet desktop editor in Rust |
+| How do AI agents pick up each other's work? | [**ContextPool**](https://github.com/yesabhishek/context-pooling) · `npm i -g ctxpool` |
+| Can you walk through a home before it's built? | [**Floorwalk**](https://floorwalk-pearl.vercel.app/), a floor plan you can walk around in |
+| Where do quick notes go if you don't trust the cloud? | [**Pastebin**](https://github.com/yesabhishek/pastebin-cli), encrypted and synced through your own GitHub |
+| What would YouTube be like if it were calm? | [**Youflix**](https://github.com/yesabhishek/youflix), no Shorts and no clutter |
+| What if focus music never ran out? | [**Lofree**](https://github.com/yesabhishek/lofree), endless lo-fi made live in VS Code |
+| How do you get a clean table out of a PDF? | [**Read Anything**](https://read-anything.vercel.app/), messy documents to clean Markdown |
+| Is this idea worth building at all? | [**Cubit HQ**](https://cubit-hq.vercel.app/), which I should probably use more often |
+| Is that actually true? | [**Truth or Bluff**](https://truth-or-bluff.vercel.app/), a fact-checking game that shows its receipts |
+| Why does every backend start with a lost hour? | [**Cedric**](https://github.com/yesabhishek/cedric) · `uvx cedric@latest init` |
+| What's actually sitting in that queue? | [**SQS Explorer**](https://github.com/yesabhishek/sqs-explorer), for when AWS won't just tell you |
 
-## What I'm up to
+The other 20 are on my [creations page](https://www.abhishekchoudhury.com/creations).
 
-- Building multi-agent research pipelines with LangChain and LangGraph at ValueLabs
-- Studying data orchestration (Airflow, Prefect, Dagster), retrieval systems that scale, and agent architectures that stay debuggable and observable
-- Shipping small tools in the open: CLIs, developer utilities, and AI products
+## The day job
 
-## Tech I work with
+- **Now:** research agents for venture capital teams. They handle about 80% of the dealflow work, and every claim can be traced to its source.
+- **Also:** a system that warns waste-to-energy plants before a machine fails.
+- **Before that:** a support agent for WhatsApp, web chat and voice that resolved 95% of queries on its own.
 
-| | |
-|---|---|
-| **Languages** | Python, Go, SQL |
-| **Backend** | Django, Django REST Framework |
-| **AI / LLM** | LangChain, LangGraph, RAG, Weaviate, QLoRA fine-tuning, Text2SQL, MCP |
-| **Data** | PySpark, Airflow, Snowflake, BigQuery, PostgreSQL, Kafka |
-| **Cloud / Infra** | AWS, Azure, Docker, Kubernetes |
-| **Certifications** | SnowPro Associate (2025), AWS Cloud Practitioner (2023), AWS Cloud Essentials (2023) |
+<details>
+<summary><b>The full lap, from intern to now</b></summary>
+<br>
 
-## Open source on GitHub
+| When | Where | What I did |
+|:---|:---|:---|
+| 2025 to now | **ValueLabs** | Multi-agent research, predictive maintenance, a big HR platform migration |
+| 2021 to 2025 | **Blue Hex Software** | Led the team behind Pyaw (support agent) and iQ Suite (RAG as a service) |
+| 2020 to 2021 | **BIMA Garage** | The Desk app, for healthcare claims and patient financing |
+| 2020 | **Freelance** | Moved old Java and C# apps to Django and React |
+| 2019 to 2020 | **Sears Holdings India** | Data engineering intern, on pipelines moving 100 TB a day |
 
-| Repo | What it does |
-|---|---|
-| [**yesabhishek/context-pooling**](https://github.com/yesabhishek/context-pooling) | ContextPool: local-first handoff packets and reusable context packs for AI coding agents. |
-| [**yesabhishek/pastebin-cli**](https://github.com/yesabhishek/pastebin-cli) | `pb`, a GitHub-backed personal pastebin CLI in Go with autosave, local cache, image paste, and sync. |
-| [**yesabhishek/endurance**](https://github.com/yesabhishek/endurance) | Open-source investment portfolio tracker powered by Kite Connect MCP, LangChain, and OpenAI. |
-| [**yesabhishek/sqs-explorer**](https://github.com/yesabhishek/sqs-explorer) | Privacy-focused web interface for managing and exploring AWS SQS queues. |
-| [**yesabhishek/phonecam-bridge**](https://github.com/yesabhishek/phonecam-bridge) | Use a phone camera over Wi-Fi and bridge it into Teams or Zoom through OBS. |
-| [**cedric**](https://pypi.org/project/cedric/) (PyPI) | Python library that cuts the time spent setting up a Django app, with configurable boilerplate. |
+</details>
 
-## Live projects
+## What I reach for
 
-- [**QuantumForge**](https://r1d1.vercel.app): plan, visualize, and estimate GPU data-center infrastructure
-- [**Read Anything**](https://read-anything.vercel.app/): convert Word, PowerPoint, Excel, EPUB, and text-based PDFs into clean Markdown
-- [**Cubit HQ**](https://cubit-hq.vercel.app/): AI financial intelligence platform for founders
-- [**Truth or Bluff**](https://truth-or-bluff.vercel.app/): investigates claims through tool calling to decide whether something is truthful or a bluff
-- [**VandoStore**](https://staging.vandostore.com): an Indian recommerce marketplace for pre-loved goods
-- [**TypeLayer**](https://typelayer.vercel.app/): detects PDF form fields in the browser and exports a real fillable PDF
+**Most days:** Python, Django, LangGraph, PostgreSQL, AWS, Docker<br>
+**When the data gets big:** PySpark, Airflow, Kafka, Snowflake, BigQuery<br>
+**When it has to be small and fast:** Rust, Go<br>
+**When the model needs help:** RAG, Weaviate, MCP, QLoRA
 
-More on the [Creations page](https://www.abhishekchoudhury.com/creations).
+## Things I've written
 
-## Experience
+- [The Real Architecture Behind Production AI Agents](https://www.abhishekchoudhury.com/blogs/the-real-architecture-behind-production)
+- [Building a GitHub Backed Pastebin CLI in Go](https://www.abhishekchoudhury.com/blogs/building-a-github-backed-pastebin)
+- [Retrieval-Augmented Generation (RAG 101)](https://www.abhishekchoudhury.com/blogs/retrieval-augmented-generation)
 
-- **ValueLabs** (Apr 2025 – present), Senior Software Development Engineer. Multi-agent pipeline automating about 80% of VC dealflow operations on Django, Weaviate, PostgreSQL, and Docker on AWS.
-- **Blue Hex Software** (Jul 2021 – Feb 2025), Senior Software Development Engineer, previously Full-stack Developer. Led the team behind Pyaw, an agentic customer service SaaS, and iQ Suite, a managed RAG-as-a-Service platform.
-- **BIMA Garage** (Dec 2020 – Jun 2021), Software Developer. BizDesk, a B2B healthcare platform handling 100,000+ transactions a day.
-- **Upwork** (Jul 2020 – Dec 2020), freelance full-stack work migrating legacy Java and C# apps to Django and React.
-- **Sears Holdings India** (Oct 2019 – Jun 2020), Data Engineer intern. PySpark ETL migrating 100TB+ of retail data from Teradata to BigQuery.
+## Say hi
 
-## Writing
+Tell me what you're building. [Email](mailto:choudhuryabhishek76@gmail.com) is best and I usually reply within a day. You can also [grab 30 minutes](https://calendly.com/yesabhishek/30min), or find me on [X](https://x.com/yessabhishek), [LinkedIn](https://www.linkedin.com/in/yesabhishek) and [my site](https://www.abhishekchoudhury.com).
 
-- [The Real Architecture Behind Production AI Agents](https://www.abhishekchoudhury.com/blogs/the-real-architecture-behind-production) (May 2026)
-- [Building a GitHub Backed Pastebin CLI in Go](https://www.abhishekchoudhury.com/blogs/building-a-github-backed-pastebin) (Apr 2026)
-- [Retrieval-Augmented Generation (RAG 101)](https://www.abhishekchoudhury.com/blogs/retrieval-augmented-generation) (Feb 2025)
-
-## Get in touch
-
-Email is the best way to reach me, and I usually reply within a day.
-
-- Email: [choudhuryabhishek76@gmail.com](mailto:choudhuryabhishek76@gmail.com)
-- Calendar: [30 minute chat](https://calendly.com/yesabhishek/30min)
-- LinkedIn: [/in/yesabhishek](https://www.linkedin.com/in/yesabhishek)
-- X: [@yessabhishek](https://x.com/yessabhishek)
+<sub>I did stand-up at open mics in college, so I'm used to things failing live.</sub>
