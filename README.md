@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/lap-dark.svg">
-  <img src="./assets/lap-light.svg" width="100%" alt="Abhishek Choudhury. I build AI agents, then deal with what breaks after the demo. A race circuit runs from Demo through Data, Agents, Guardrails and Monitoring.">
+  <img src="./assets/lap-light.svg" width="100%" alt="Abhishek Choudhury. I build AI agents, then deal with what breaks after the demo. A Red Bull and a Ferrari Formula 1 car race around a circuit that runs from Demo through Data, Agents, Guardrails and Monitoring.">
 </picture>
 
 Hi, I'm Abhishek. I'm a senior software engineer at **ValueLabs** in Hyderabad, and most of my work is the part of the lap that comes after "Demo".
